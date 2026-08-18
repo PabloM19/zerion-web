@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#dff4e8"/>
+  <circle cx="195" cy="165" r="26" fill="#ef6b54"/>
+  <circle cx="195" cy="360" r="26" fill="#163d35"/>
+  <circle cx="195" cy="555" r="26" fill="#5c74d8"/>
+  <path d="M221 165C420 165 390 310 590 310M221 360H590M221 555C420 555 390 410 590 410" fill="none" stroke="#163d35" stroke-width="7"/>
+  <rect x="590" y="270" width="230" height="180" rx="28" fill="#fff" stroke="#163d35" stroke-width="7"/>
+  <path d="M820 360H1040" stroke="#163d35" stroke-width="7"/>
+  <path d="m1000 320 40 40-40 40" fill="none" stroke="#163d35" stroke-width="7"/>
+  <text x="705" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#163d35">IMPACTO</text>
+  <text x="705" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#163d35">DIFICULTAD</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#dfe6fa"/>
+  <path d="M160 180H510L615 360 510 540H160L265 360Z" fill="#fff" stroke="#20355f" stroke-width="7"/>
+  <path d="M615 360H1010" stroke="#20355f" stroke-width="9" stroke-linecap="round"/>
+  <path d="m970 315 45 45-45 45" fill="none" stroke="#20355f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="265" cy="360" r="34" fill="#ef6b54"/>
+  <circle cx="390" cy="360" r="34" fill="#e4b54b"/>
+  <circle cx="515" cy="360" r="34" fill="#63aa82"/>
+  <rect x="735" y="270" width="230" height="180" rx="28" fill="#20355f"/>
+  <path d="M785 332H915M785 374H885" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+  <rect x="785" y="402" width="92" height="20" rx="10" fill="#ef6b54"/>
+  <text x="375" y="615" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#20355f">INTENCION / EVIDENCIA / ACCION</text>
+</svg>

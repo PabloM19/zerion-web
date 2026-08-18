@@ -1,0 +1,14 @@
+/*
+Theme Name: Zerion
+Theme URI: https://zerion.es/
+Author: Zerion
+Author URI: https://zerion.es/
+Description: Tema a medida para la nueva web de Zerion. Incluye rutas WordPress reales, renderizado previo para SEO y la experiencia interactiva original.
+Version: 1.0.0
+Requires at least: 6.4
+Requires PHP: 7.4
+Text Domain: zerion
+License: Proprietary
+*/
+
+/* The production interface is loaded from assets/css/app.css. */
